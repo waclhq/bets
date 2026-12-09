@@ -266,6 +266,20 @@
       "winner": null,
       "proposedAt": "2026-11-22T17:06:21.239Z",
       "acceptedAt": "2026-11-22T17:07:52.764Z"
+    },
+    {
+      "id": "b-mxfd5s57-j6vc2",
+      "season": 2026,
+      "proposer": "konciak",
+      "opponent": "buzik",
+      "terms": "Winner of head to head week 14",
+      "stakeKind": "cash",
+      "stake": 20,
+      "forfeit": "",
+      "resolves": "",
+      "status": "proposed",
+      "winner": null,
+      "proposedAt": "2026-12-09T00:02:04.603Z"
     }
   ]
 }
