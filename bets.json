@@ -307,9 +307,10 @@
       "stake": 20,
       "forfeit": "",
       "resolves": "Week 13",
-      "status": "proposed",
+      "status": "live",
       "winner": null,
-      "proposedAt": "2026-12-19T11:50:03.728Z"
+      "proposedAt": "2026-12-19T11:50:03.728Z",
+      "acceptedAt": "2026-12-19T11:51:13.272Z"
     }
   ]
 }
