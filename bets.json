@@ -312,7 +312,8 @@
       "status": "live",
       "winner": null,
       "proposedAt": "2026-12-19T11:50:03.728Z",
-      "acceptedAt": "2026-12-19T11:51:13.272Z"
+      "acceptedAt": "2026-12-19T11:51:13.272Z",
+      "paidAt": "2026-12-19T16:53:17.310Z"
     }
   ]
 }
