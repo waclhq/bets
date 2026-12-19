@@ -282,6 +282,20 @@
       "proposedAt": "2026-12-09T00:02:04.603Z",
       "acceptedAt": "2026-12-19T04:10:36.521Z",
       "paidAt": "2026-12-19T04:11:09.606Z"
+    },
+    {
+      "id": "b-mxucoqgr-w5aes",
+      "season": 2026,
+      "proposer": "lalwani",
+      "opponent": "buzik",
+      "terms": "QF Winner",
+      "stakeKind": "cash",
+      "stake": 100,
+      "forfeit": "",
+      "resolves": "Dec 22",
+      "status": "proposed",
+      "winner": null,
+      "proposedAt": "2026-12-19T11:45:21.916Z"
     }
   ]
 }
