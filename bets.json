@@ -296,6 +296,20 @@
       "status": "proposed",
       "winner": null,
       "proposedAt": "2026-12-19T11:45:21.916Z"
+    },
+    {
+      "id": "b-mxucurww-hm1vm",
+      "season": 2026,
+      "proposer": "lalwani",
+      "opponent": "baugh",
+      "terms": "I will beat you in week 13 (LOST just putting on record)",
+      "stakeKind": "cash",
+      "stake": 20,
+      "forfeit": "",
+      "resolves": "Week 13",
+      "status": "proposed",
+      "winner": null,
+      "proposedAt": "2026-12-19T11:50:03.728Z"
     }
   ]
 }
