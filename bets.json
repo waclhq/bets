@@ -293,9 +293,10 @@
       "stake": 100,
       "forfeit": "",
       "resolves": "Dec 22",
-      "status": "proposed",
+      "status": "live",
       "winner": null,
-      "proposedAt": "2026-12-19T11:45:21.916Z"
+      "proposedAt": "2026-12-19T11:45:21.916Z",
+      "acceptedAt": "2026-12-19T15:57:10.366Z"
     },
     {
       "id": "b-mxucurww-hm1vm",
